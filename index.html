@@ -12,7 +12,7 @@
   </head>
   <body>
     <header>
-      <img src="images/logo.svg" alt="logo" />
+      <img src="images/logo-principal.svg" alt="logo" />
       <nav>
         <ul>
           <li>Home</li>
@@ -27,5 +27,56 @@
         <button class="signin">Sign In</button>
       </div>
     </header>
+    <main>
+      <section class="foto-form">
+        <img src="images/sydney.jpg" alt="sydney" />
+        <div class="texto-foto-form">
+          <h1>Enjoy Your Dream Vacation</h1>
+          <p>
+            Plan and book our perfect trip with expert advice, travel tips,
+            destination information and inspiration from us
+          </p>
+        </div>
+        <div>
+          <form>
+            <div>
+              <img src="icono-ubicacion.svg" alt="Location" />
+              <input
+                type="text"
+                name="destination"
+                placeholder="Where are you going?"
+              />
+            </div>
+            <div>
+              <img src="icono-calendario.svg" alt="Check in" />
+              <input
+                type="text"
+                name="checkin"
+                onfocus="this.type = 'date'"
+                onblur="if (!this.value) this.type = 'text';"
+                placeholder="Check in date"
+              />
+            </div>
+            <div>
+              <img src="icono-calendario.svg" alt="Check out" />
+              <input
+                type="text"
+                name="checkout"
+                onfocus="this.type = 'date'"
+                onblur="if (!this.value) this.type = 'text';"
+                placeholder="Check out date"
+              />
+            </div>
+            <div>
+              <img src="icono-usuario.svg" alt="Guests" />
+              <input type="text" name="guests" placeholder="Guests" />
+            </div>
+
+            <!-- Botón: Search -->
+            <button type="submit">Search</button>
+          </form>
+        </div>
+      </section>
+    </main>
   </body>
 </html>

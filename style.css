@@ -1,6 +1,6 @@
 body{
-    padding-left: 100px;
-    padding-right: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
     font-family: 'SF Pro Display', sans-serif;
 }
 header{
@@ -49,4 +49,34 @@ header nav ul li{
     line-height: 20px;
     letter-spacing: 2%;
     color: #FFFFFF;
+}
+.foto-form{
+    position: relative;
+}
+.foto-form img{
+    width: 1240px;
+    height: 500px;
+    object-fit: cover;
+    object-position: 50% 22%;
+    filter: brightness(70%);
+}
+.texto-foto-form{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #FFFFFF;
+}
+.texto-foto-form h1{
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.texto-foto-form p{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 2%;
 }
