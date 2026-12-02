@@ -1,0 +1,52 @@
+body{
+    padding-left: 100px;
+    padding-right: 100px;
+    font-family: 'SF Pro Display', sans-serif;
+}
+header{
+    height: 68px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header img{
+    width: 159px;
+    height: 24px;
+}
+header nav ul{
+    display: flex;
+    gap: 48px;
+}
+header nav ul li{
+    list-style: none;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2%;
+    font-style: normal;
+    line-height: 100%;
+    color: #333333;
+}
+.usuario{
+    gap: 10px;
+}
+.register{
+    width: 92px;
+    height: 40px;
+    border-radius: 6px;
+    border: 1px solid #2F80ED;
+    background-color: #FFFFFF;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 2%;
+    color: #2F80ED;
+}
+.signin{
+    width: 82px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: #2F80ED;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 2%;
+    color: #FFFFFF;
+}
