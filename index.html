@@ -23,13 +23,17 @@
         </ul>
       </nav>
       <div class="usuario">
-        <button class="register">Register</button>
-        <button class="signin">Sign In</button>
+        <button class="registrar">Register</button>
+        <button class="iniciar-sesion">Sign In</button>
       </div>
     </header>
     <main>
       <section class="foto-form">
-        <img src="images/sydney.jpg" alt="sydney" />
+        <img
+          class="imagen-destacada"
+          src="images/sydney.jpg"
+          alt="Sydney Harbour"
+        />
         <div class="texto-foto-form">
           <h1>Enjoy Your Dream Vacation</h1>
           <p>
@@ -37,18 +41,18 @@
             destination information and inspiration from us
           </p>
         </div>
-        <div>
-          <form>
-            <div>
-              <img src="icono-ubicacion.svg" alt="Location" />
+        <div class="contenedor-formulario">
+          <form class="formulario-viaje">
+            <div class="campo-formulario campo-destino">
+              <img src="images/location-logo.svg" alt="" />
               <input
                 type="text"
                 name="destination"
                 placeholder="Where are you going?"
               />
             </div>
-            <div>
-              <img src="icono-calendario.svg" alt="Check in" />
+            <div class="campo-formulario campo-entrada">
+              <img src="images/date-logo.svg" alt="" />
               <input
                 type="text"
                 name="checkin"
@@ -57,8 +61,8 @@
                 placeholder="Check in date"
               />
             </div>
-            <div>
-              <img src="icono-calendario.svg" alt="Check out" />
+            <div class="campo-formulario campo-salida">
+              <img src="images/date-logo.svg" alt="" />
               <input
                 type="text"
                 name="checkout"
@@ -67,16 +71,169 @@
                 placeholder="Check out date"
               />
             </div>
-            <div>
-              <img src="icono-usuario.svg" alt="Guests" />
+            <div class="campo-formulario campo-personas">
+              <img src="images/guests-logo.svg" alt="" />
               <input type="text" name="guests" placeholder="Guests" />
             </div>
-
-            <!-- Botón: Search -->
-            <button type="submit">Search</button>
+            <button class="boton-buscar" type="submit">Search</button>
           </form>
         </div>
       </section>
+      <section class="aviso-viaje">
+        <span class="icono-aviso" aria-hidden="true">!</span>
+        <p>
+          Check the latest COVID-19 restrictions before you travel.
+          <a href="#">Learn more</a>
+        </p>
+      </section>
+      <section class="seccion-destinos">
+        <h2>Enjoy your dream vacation</h2>
+        <p>
+          Plan and book our perfect trip with expert advice, travel tips,
+          destination information and inspiration from us
+        </p>
+        <div class="lista-destinos">
+          <div class="tarjeta-destino">
+            <img src="images/australia.jpg" alt="Sydney Harbour, Australia" />
+            <h3>Australia</h3>
+            <p>2246 properties</p>
+          </div>
+          <div class="tarjeta-destino">
+            <img src="images/japan.jpg" alt="A temple in Japan" />
+            <h3>Japan</h3>
+            <p>1278 properties</p>
+          </div>
+          <div class="tarjeta-destino">
+            <img src="images/zealand.jpg" alt="Coastline in New Zealand" />
+            <h3>New Zealand</h3>
+            <p>480 properties</p>
+          </div>
+          <div class="tarjeta-destino">
+            <img src="images/greece.jpg" alt="Coastal town in Greece" />
+            <h3>Greece</h3>
+            <p>320 properties</p>
+          </div>
+        </div>
+      </section>
+      <section class="seccion-inspiracion">
+        <h2>Get inspiration for your next trip</h2>
+        <div class="lista-inspiracion">
+          <div class="tarjeta-inspiracion">
+            <img src="images/sydney.jpg" alt="" />
+            <div class="texto-inspiracion">
+              <h3>Sydney's 10 most fashionable 5 star hotels</h3>
+              <p>
+                Browse the fastest growing tourism sector in the heart of
+                Australia's tourism capital ...
+              </p>
+            </div>
+          </div>
+          <div class="tarjeta-inspiracion">
+            <img src="images/vegan.jpg" alt="" />
+            <div class="texto-inspiracion">
+              <h3>Top cities for Vegan Travellers</h3>
+              <p>
+                Top sites where you do not have to worry about being a vegan.
+                Our tourist guide is here...
+              </p>
+            </div>
+          </div>
+          <div class="tarjeta-inspiracion">
+            <img src="images/covid.jpg" alt="" />
+            <div class="texto-inspiracion">
+              <h3>World's top destinations during and post covid timeline</h3>
+              <p>
+                Pandemic is still intact and will be here for a longer time.
+                Here's where your next destination...
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="seccion-hoteles">
+        <h2>Popular hotels</h2>
+        <div class="lista-hoteles">
+          <div class="tarjeta-hotel">
+            <img src="images/lakeside.jpg" alt="Lakeside Motel Waterfront" />
+            <h3>Lakeside Motel Waterfront</h3>
+            <p>2246 properties</p>
+          </div>
+          <div class="tarjeta-hotel">
+            <img src="images/recce.jpg" alt="Recce Graham resort" />
+            <h3>Recce Graham resort</h3>
+            <p>1278 properties</p>
+          </div>
+          <div class="tarjeta-hotel">
+            <img src="images/fireside.jpg" alt="Fireside Dinners" />
+            <h3>Fireside Dinners</h3>
+            <p>480 properties</p>
+          </div>
+          <div class="tarjeta-hotel">
+            <img src="images/oculous.jpg" alt="Oculous Inn Stay" />
+            <h3>Oculous Inn Stay</h3>
+            <p>320 properties</p>
+          </div>
+        </div>
+      </section>
+      <section class="banner-aplicacion">
+        <div class="texto-aplicacion">
+          <h2>
+            Download the mobile application for bonus coupons and travel codes
+          </h2>
+          <button type="button">Download mobile app</button>
+        </div>
+        <img
+          class="imagen-movil"
+          src="images/movil-absolute.png"
+          alt="my Dream Place mobile app"
+        />
+      </section>
     </main>
+    <footer class="pie-pagina">
+      <div class="presentacion-pie">
+        <h2>Explore the world with My Dream place</h2>
+        <p>Discover new places and experiences</p>
+      </div>
+      <div class="columnas-pie">
+        <div class="columna-pie marca-pie">
+          <img src="images/logo-principal.svg" alt="my Dream Place" />
+          <p>Your next go to companion for travel</p>
+        </div>
+        <div class="columna-pie">
+          <h3>Company</h3>
+          <a href="#">About</a>
+          <a href="#">Jobs</a>
+          <a href="#">Newsroom</a>
+          <a href="#">Advertising</a>
+          <a href="#">Contact us</a>
+        </div>
+        <div class="columna-pie">
+          <h3>Explore</h3>
+          <a href="#">Australia</a>
+          <a href="#">New Zealand</a>
+          <a href="#">United States America (USA)</a>
+          <a href="#">Greece</a>
+          <a href="#">Maldives</a>
+          <a href="#">Singapore</a>
+          <a href="#">See more</a>
+        </div>
+        <div class="columna-pie">
+          <h3>Terms and Policies</h3>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of use</a>
+          <a href="#">Accessibility</a>
+          <a href="#">Refund system policy</a>
+        </div>
+        <div class="columna-pie">
+          <h3>Help</h3>
+          <a href="#">Support</a>
+          <a href="#">Cancel your bookings</a>
+          <a href="#">Use Coupon</a>
+          <a href="#">Refund Policies</a>
+          <a href="#">International Travel Documents</a>
+        </div>
+      </div>
+      <div class="copyright-pie">&copy; My Dream Place 2022</div>
+    </footer>
   </body>
 </html>
